@@ -36,7 +36,7 @@ python3 scripts/jerk_drums.py --chords G,A,D,E --pickup step
 ## Steps
 
 1. `connection_status`, then `set_tempo` 100. Run `analyze_folder` once on the library so the class filters work.
-2. Find each sample with `search_samples` (class `snare`, `clap`, `hat`, `vocal`, `fx`, `808`). Audition by name and pick tight, short one-shots. For the 808, set `root_key` from `sample_analysis` (`root_pitch.midi`), which is usually 24 for an 808 tuned to C.
+2. Find each sample with `search_samples` (class `snare`, `clap`, `open_hat`, `chant`, `fx`, `808`, with `playback: one_shot`). Audition by name and pick tight, short one-shots. For the 808, set `root_key` from `sample_analysis` (`root_pitch.midi`), which is usually 24 for an 808 tuned to C.
 3. Add the sampler channels. Set `cut_itself` on the 808 and on each chant so a new hit stops the last one.
 4. Route to mixer inserts: 808, clap, snare and hats get one insert each, and the chants, offbeat and scratch share one Vox FX insert.
 5. Create the patterns: `Drums` (16 steps, every lane), `Intro Drums` (16 steps, no clap), `Vox FX` (32 steps, scratch) and `808` (16 steps per chord bar). Write the notes with `replace_lane`.
