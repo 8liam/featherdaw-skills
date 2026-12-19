@@ -15,6 +15,7 @@ npx skills add 8liam/openstudio-skills
 | `openstudio-layered-lead` | A lead in four layers: a three-part bell melody, a sampled hook, a counter melody and a pad. |
 | `openstudio-song-arrangement` | A 32-bar form with an intro, one-bar breaks and drops, A/B patterns and markers. |
 | `openstudio-mix-master` | Insert chains, a master chain, and per-section loudness checks in place of listening. |
+| `openstudio-flp-import` | Converts an FL Studio `.flp` to an `.osp`: notes, steps, clips and levels, with a sound picked for each channel. |
 
 Install one skill: `npx skills add 8liam/openstudio-skills --skill openstudio-jerk-beat`
 
@@ -22,6 +23,6 @@ Install one skill: `npx skills add 8liam/openstudio-skills --skill openstudio-je
 
 - openstudio with its MCP server (`openstudio-mcp`) connected to your agent.
 - A sample library with drum one-shots, an 808, a few vocal chants and a lead one-shot.
-- Python 3 for the note generators in `scripts/`. They use the standard library only.
+- Python 3 for the scripts in `scripts/`. They use the standard library only.
 
 MIT licensed.
