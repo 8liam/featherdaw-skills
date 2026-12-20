@@ -1,6 +1,6 @@
 ---
-name: openstudio-jerk-beat
-description: Build textbook jerk drums and 808 in openstudio - 100 BPM, the 3-3-3 syncopated snare, 8th-note clap roll in the drops, quarter-note open hat, offbeat vocal chants, scratches every 2 bars and a bouncing dotted-8th 808 with a pickup. Use for jerk, xaviersobased-style, YT-style or "jerk type beat" requests, or when drums don't feel jerk enough.
+name: featherdaw-jerk-beat
+description: Build textbook jerk drums and 808 in FeatherDAW - 100 BPM, the 3-3-3 syncopated snare, 8th-note clap roll in the drops, quarter-note open hat, offbeat vocal chants, scratches every 2 bars and a bouncing dotted-8th 808 with a pickup. Use for jerk, xaviersobased-style, YT-style or "jerk type beat" requests, or when drums don't feel jerk enough.
 ---
 
 # Jerk beat
@@ -46,7 +46,7 @@ python3 scripts/jerk_drums.py --chords G,A,D,E --pickup step
    - Hats: `openstudio.transient` attack +6, sustain -2, then `openstudio.eq` low cut 300 Hz and high shelf 9 kHz +3 dB (ids 50, 51).
    - 808: `openstudio.floorline` with preset `Effects/Floorline/Jerk Sub Weight`, then `openstudio.compressor` threshold -14, ratio 3, attack 20, release 150, makeup 2.
 7. Faders to start from: clap 1.0, snare 0.8, hats 1.2, Vox FX 0.78, 808 1.25 to 1.7. Then check with `render_report`: in a drop the 808 should sit at about -9 LUFS, hats at about -14.7, snare at about -15.7, clap at about -15.5 and Vox FX at about -23.7.
-8. Lay out the sections with `openstudio-song-arrangement`. The 808 and the clap roll wait for the first drop.
+8. Lay out the sections with `featherdaw-song-arrangement`. The 808 and the clap roll wait for the first drop.
 
 ## Rules
 

@@ -1,6 +1,6 @@
 ---
-name: openstudio-good-song
-description: Make a finished, good-sounding beat in openstudio from scratch or from a reference track - pick key, tempo and chords, then build jerk drums and 808, a four-layer lead, a 32-bar arrangement and a mix and master, ending with a WAV and stems. Use when asked to make a beat or song, "make it a good song", recreate the feel of a reference in another style, or iterate on a beat the user keeps giving short feedback on.
+name: featherdaw-good-song
+description: Make a finished, good-sounding beat in FeatherDAW from scratch or from a reference track - pick key, tempo and chords, then build jerk drums and 808, a four-layer lead, a 32-bar arrangement and a mix and master, ending with a WAV and stems. Use when asked to make a beat or song, "make it a good song", recreate the feel of a reference in another style, or iterate on a beat the user keeps giving short feedback on.
 ---
 
 # Good song
@@ -24,10 +24,10 @@ This is the order that turned a loop into a song the user called good. Each step
 
 1. **Connect.** Run `connection_status`. In live mode the app must speak the same protocol as the MCP server; if it doesn't, ask the user to update or reopen the app. Save the user's open project before you start a new one, and never discard it.
 2. **Pick the harmony.** Choose a key and 4 chords, one per bar, all diatonic. `scale_info` and `chord_progression` help. With a reference track, take its tempo and key (`analyze_reference`, or librosa on its stems) and borrow only the feel: write original notes, don't copy the melody.
-3. **Drums and 808.** Follow `openstudio-jerk-beat`, or the drum skill for the asked-for genre.
-4. **Lead.** Follow `openstudio-layered-lead` with the same key and chords.
-5. **Arrange.** Follow `openstudio-song-arrangement`.
-6. **Mix, master and render.** Follow `openstudio-mix-master`, ending with `render_wav` and `render_stems` as version N.
+3. **Drums and 808.** Follow `featherdaw-jerk-beat`, or the drum skill for the asked-for genre.
+4. **Lead.** Follow `featherdaw-layered-lead` with the same key and chords.
+5. **Arrange.** Follow `featherdaw-song-arrangement`.
+6. **Mix, master and render.** Follow `featherdaw-mix-master`, ending with `render_wav` and `render_stems` as version N.
 7. **Report back briefly.** Give the file paths, what changed, the measured LUFS and peak, and anything you estimated rather than measured.
 
 ## Taking feedback

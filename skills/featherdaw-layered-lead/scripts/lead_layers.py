@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the notes of a four-layer lead for openstudio's write_notes tool.
+"""Write the notes of a four-layer lead for FeatherDAW's write_notes tool.
 
 Give a key and one chord per bar (an even number of bars, usually 4). The
 script prints JSON with one note list per pattern:

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the notes of a jerk drum kit and 808 for openstudio's write_notes tool.
+"""Write the notes of a jerk drum kit and 808 for FeatherDAW's write_notes tool.
 
 Prints JSON with one note list per lane. Times are ticks (96 per quarter,
 24 per step, 384 per bar). Drum lanes play the sampler's root key (60).

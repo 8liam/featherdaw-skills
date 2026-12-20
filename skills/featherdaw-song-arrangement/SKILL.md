@@ -1,6 +1,6 @@
 ---
-name: openstudio-song-arrangement
-description: Arrange patterns into a full song in openstudio's playlist - a 32-bar form with an 8-bar intro, one-bar breaks before each drop, alternating A/B patterns with pickup endings, parts held back until the drop, time markers and a per-section loudness check. Use when asked to arrange a song, lay out a beat, add an intro, breaks or drops, or turn a loop into a song.
+name: featherdaw-song-arrangement
+description: Arrange patterns into a full song in FeatherDAW's playlist - a 32-bar form with an 8-bar intro, one-bar breaks before each drop, alternating A/B patterns with pickup endings, parts held back until the drop, time markers and a per-section loudness check. Use when asked to arrange a song, lay out a beat, add an intro, breaks or drops, or turn a loop into a song.
 ---
 
 # Song arrangement

@@ -1,6 +1,6 @@
 ---
-name: openstudio-layered-lead
-description: Write a lead in openstudio that sounds full instead of thin, using four layers - a three-part bell melody (high falling notes, middle 16th arpeggio, low 16th pulse), a sampled quarter-note hook with delay, a pulsing counter melody and a soft pad. Use when a melody or lead is boring, cheap, too simple, needs more layers, or needs to be smarter, especially in jerk, plugg, pluggnb or rage beats.
+name: featherdaw-layered-lead
+description: Write a lead in FeatherDAW that sounds full instead of thin, using four layers - a three-part bell melody (high falling notes, middle 16th arpeggio, low 16th pulse), a sampled quarter-note hook with delay, a pulsing counter melody and a soft pad. Use when a melody or lead is boring, cheap, too simple, needs more layers, or needs to be smarter, especially in jerk, plugg, pluggnb or rage beats.
 ---
 
 # Layered lead
@@ -42,7 +42,7 @@ It prints `bell_a`, `bell_b`, `lead_a`, `lead_b`, `counter` and `pad` as note li
 3. Add the channels with `apply_batch`. Use `add_instrument_channel` with `preset` for the bell, counter and pad, and `add_sampler_channel` for the hook. Give each its own mixer insert and use `create_pattern` with `length_steps` 64 (bell A/B, lead A/B) and 32 (counter). Ids made in a batch can't be used later in that same batch, so create first and write notes in a second batch.
 4. Run the script and write each list with `write_notes` and `mode: replace_lane`.
 5. Add the insert effects from the table. Read parameter ids with `get_processor_params`: on `openstudio.eq` id 0 is low cut frequency and id 3 turns low cut on; on `openstudio.delay` id 1 is feedback, id 2 is mix and id 3 is sync, where 4 is 1/8D.
-6. Place the clips. `openstudio-song-arrangement` covers where they go.
+6. Place the clips. `featherdaw-song-arrangement` covers where they go.
 7. Run `render_report` and set faders so that in a drop the bell sits at about -15 LUFS, the hook at about -14, the counter at about -20 and the pad at about -24. The 808 stays louder than all of them.
 
 ## Rules

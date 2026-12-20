@@ -1,6 +1,6 @@
 ---
-name: openstudio-mix-master
-description: Mix and master a beat in openstudio with built-in processors and check it by measurement, since the agent can't listen - insert chains for 808, hats, snare, clap and melody, a master chain (EQ, Tri Squash, soft clipper, limiter), per-section LUFS targets from render_report, then render_wav and render_stems. Use for "mix and master", "hats or 808 should hit harder", "melody too loud", "duck the melody", or when rendering the final WAV and stems.
+name: featherdaw-mix-master
+description: Mix and master a beat in FeatherDAW with built-in processors and check it by measurement, since the agent can't listen - insert chains for 808, hats, snare, clap and melody, a master chain (EQ, Tri Squash, soft clipper, limiter), per-section LUFS targets from render_report, then render_wav and render_stems. Use for "mix and master", "hats or 808 should hit harder", "melody too loud", "duck the melody", or when rendering the final WAV and stems.
 ---
 
 # Mix and master
